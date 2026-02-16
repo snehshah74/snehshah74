@@ -8,7 +8,7 @@ From co-founding startups and scaling them to 10X growth, to shipping impact at 
 
 ## 😎 About Me
 
-- **Product Leader** with 3+ years of experience in product management, product strategy, and GTM for B2B SaaS & AI-driven platforms.
+- **Product Leader** with 4+ years of experience in product management, product strategy, and GTM for B2B SaaS & AI-driven platforms.
 
 - My superpowers:  
   - Defining vision, roadmapping, marshalling teams to launch AI products  
