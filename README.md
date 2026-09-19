@@ -8,7 +8,7 @@ From co-founding startups and scaling them to 10X growth, to shipping impact at 
 
 ## 😎 About Me
 
-- **Product Leader** with 4+ years of experience in product management, product strategy, and GTM for B2B SaaS & AI-driven platforms.
+- **Product Leader** with 5+ years of experience in product management, product strategy, and GTM for B2B SaaS & AI-driven platforms.
 
 - My superpowers:  
   - Defining vision, roadmapping, marshalling teams to launch AI products  
@@ -23,11 +23,12 @@ Find out more at [my portfolio](https://snehshah.vercel.app)
 
 | Role                                    | Company                   | Dates                 |
 |------------------------------------------|---------------------------|-----------------------|
-| Product Manager                         | Humanitarians AI          | Jul 2025–Present      |
+| Implementation/Technical Program Manager | CohesionIB                | Apr 2026–Sept 2026    |
+| Product Manager                          | Humanitarians AI          | Jul 2025–Apr 2026     |
 | Product Manager Intern                   | JuliaHub Inc.             | Aug 2024–Feb 2025     |
 | Product Manager Intern                   | MindFire Inc.             | Jun 2024–Aug 2024     |
 | Lead Product Manager                     | Webvision Solution Ltd.   | Jan 2022–Jul 2023     |
-| Co-Founder & Lead Product Manager        | GrowthCruise              | Sept 2020–Jan 2022    |
+| Co-Founder & Lead Product Manager        | GrowthCruise              | Sep 2019–Jan 2022    |
 
 ## 💡 Want a sneak peek or to chat about my experience?  
 
