@@ -22,9 +22,7 @@ Find out more at [my portfolio](https://snehshah.vercel.app)
 ## 💼 Companies I worked at
 
 | Role                                    | Company                   | Dates                 |
-|------------------------------------------|---------------------------|-----------------------|
-| Implementation/Technical Program Manager | CohesionIB                | Apr 2026–Sept 2026    |
-| Product Manager                          | Humanitarians AI          | Jul 2025–Apr 2026     |
+|------------------------------------------|---------------------------|---------------------- 
 | Product Manager Intern                   | JuliaHub Inc.             | Aug 2024–Feb 2025     |
 | Product Manager Intern                   | MindFire Inc.             | Jun 2024–Aug 2024     |
 | Lead Product Manager                     | Webvision Solution Ltd.   | Jan 2022–Jul 2023     |
