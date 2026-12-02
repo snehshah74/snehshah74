@@ -17,8 +17,6 @@ From co-founding startups and scaling them to 10X growth, to shipping impact at 
   - Turning big ideas into clear strategies and feature roadmaps
   - Prioritizing what drives impact and drawing clear lines from vision → action
 
-Find out more at [my portfolio](https://snehshah.vercel.app)
-
 ## 💼 Companies I worked at
 
 | Role                                    | Company                   | Dates                 |
