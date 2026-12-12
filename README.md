@@ -17,15 +17,6 @@ From co-founding startups and scaling them to 10X growth, to shipping impact at 
   - Turning big ideas into clear strategies and feature roadmaps
   - Prioritizing what drives impact and drawing clear lines from vision → action
 
-## 💼 Companies I worked at
-
-| Role                                    | Company                   | Dates                 |
-|------------------------------------------|---------------------------|---------------------- 
-| Product Manager Intern                   | JuliaHub Inc.             | Aug 2024–Feb 2025     |
-| Product Manager Intern                   | MindFire Inc.             | Jun 2024–Aug 2024     |
-| Lead Product Manager                     | Webvision Solution Ltd.   | Jan 2022–Jul 2023     |
-| Co-Founder & Lead Product Manager        | GrowthCruise              | Sep 2019–Jan 2022    |
-
 ## 💡 Want a sneak peek or to chat about my experience?  
 
 - 📧 [Email me](mailto:snehshah74@gmail.com)
